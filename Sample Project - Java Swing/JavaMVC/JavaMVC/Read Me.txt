@@ -1,0 +1,9 @@
+This is a sample project that uses Java Swing with MVC Architecture.
+
+1) Check Database configurations in app.config file.
+
+2) Double click build.bat file to compile the project.
+
+3) Double click run.bat to execute the project.
+
+Good Luck!
